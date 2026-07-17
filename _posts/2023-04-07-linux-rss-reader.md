@@ -30,3 +30,9 @@ tags: [RSS]
 另外基于 Gnome/KDE 的阅读器没测试。结论是用回了 Liferea ，天道好轮回。
 
 另外我还试了试 newsboat ，命令行无法显示图片，其他都好。
+
+
+---
+
+20260627 补充：
+https://github.com/nkanaev/yarr
